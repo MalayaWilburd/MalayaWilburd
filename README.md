@@ -1,7 +1,7 @@
 <h1 align="center">
   Malaya Wilburd
   <br/>
-  Data Scientist | Machine Learning | Data Analytics
+  Data Scientist | Machine Learning | Artificial Intellgience
 </h1>
 
 <h2>About Me</h2>
